@@ -653,14 +653,23 @@ section.panels_pog62O {
 }
 .videoControls_FJ99sr {
   border-radius: var(--border-radius-strong);
-  width: 95%;
+  backdrop-filter: blur(2px);
+  width: unset;
   padding: 2px;
-  margin: 14px 10px;
+  left: 6px;
+  right: 6px;
+  bottom: 4px;
 }
 [data-fullscreen="true"] .videoControls_FJ99sr {
-  background-color: var(--opacity-black-60);
-  border-radius: var(--border-radius-strong);
-  margin: 16px 30px;
+  left: calc( var(--ocean-gap) * 2 );
+  right: calc( var(--ocean-gap) * 2 );
+  bottom: var(--ocean-gap);
+}
+.fakeEdges_s1cr3c {
+  border-radius: var(--border-radius-medium);
+  &:before, &:after {
+    content: unset;
+  }
 }
 
 
