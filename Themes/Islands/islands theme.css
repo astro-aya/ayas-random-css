@@ -374,6 +374,10 @@ section.panels_pog62O {
   border-radius: var(--border-radius-strong);
   height: 22px;
 }
+.chipletContainerInner_k8jyN7  {
+  border-radius: var(--border-radius-weak);
+  padding: 1px 4px;
+}
 /* badge island */
 .managed_IqWmhA:before {
   background-color: var(--profile-gradient-modal-background-color) !important;
